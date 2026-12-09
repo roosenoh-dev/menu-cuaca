@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kedai Kopi Senja — Menu Sesuai Cuaca</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-cuaca="cerah">
+  <header class="kepala">
+    <p class="logo">☕ Kedai Kopi Senja</p>
+    <h1>Mau minum apa, <em>cuaca begini?</em></h1>
+  </header>
+
+  <main>
+    <section id="status-cuaca" class="status" aria-live="polite">
+      <span id="ikon-cuaca" class="ikon" aria-hidden="true">🌤️</span>
+      <div>
+        <p id="label-cuaca" class="label">Membaca langit…</p>
+        <p id="detail-cuaca" class="detail"></p>
+      </div>
+      <button id="tombol-lokasi" type="button" class="tombol-lokasi" title="Cek ulang cuaca">↻ Cek ulang</button>
+    </section>
+
+    <section class="rekomendasi">
+      <h2>3 Rekomendasi Hari Ini</h2>
+      <p id="sapaan" class="sapaan"></p>
+      <ol id="daftar-rekomendasi" class="daftar"></ol>
+    </section>
+
+    <section class="manual">
+      <h2>Atau pilih cuacanya sendiri</h2>
+      <div id="pilihan-cuaca" class="pilihan" role="group" aria-label="Pilih cuaca"></div>
+    </section>
+
+    <details class="lengkap">
+      <summary>Lihat menu lengkap</summary>
+      <div id="menu-lengkap" class="menu-lengkap"></div>
+    </details>
+  </main>
+
+  <footer>Menu dan harga bersifat contoh (dummy). Data cuaca: Open-Meteo.</footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/rekomendasi.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
