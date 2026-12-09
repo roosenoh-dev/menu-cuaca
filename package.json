@@ -5,6 +5,7 @@
   "description": "Menu Kedai Kopi Senja: tiga rekomendasi menu berdasarkan cuaca.",
   "scripts": {
     "start": "python3 -m http.server 8000",
+    "build": "node scripts/build-standalone.js",
     "test": "node --test test/*.test.js"
   }
 }

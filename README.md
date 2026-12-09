@@ -26,6 +26,16 @@ npm start
 
 Lalu buka http://localhost:8000.
 
+## Versi satu file
+
+`standalone/index.html` berisi seluruh aplikasi (HTML, CSS, dan JS) dalam **satu file**, jadi bisa dikirim
+atau dibuka sendirian tanpa folder `css/` dan `js/`. File ini dibuat otomatis dari kode utama, jadi jangan
+diedit langsung. Setelah mengubah menu atau kode, buat ulang dengan:
+
+```bash
+npm run build
+```
+
 ## Tes
 
 Butuh Node.js 18+:
@@ -43,6 +53,8 @@ js/menu.js            Data menu dummy + skor kecocokan per cuaca
 js/rekomendasi.js     Logika klasifikasi cuaca & pemilihan 3 menu (tanpa DOM, bisa diuji)
 js/app.js             Ambil lokasi & cuaca, lalu tampilkan hasilnya
 test/                 Tes unit (node:test)
+scripts/              Skrip pembuat versi satu file
+standalone/index.html Seluruh aplikasi dalam satu file (hasil `npm run build`)
 ```
 
 ## Mengganti menu
