@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-kuah-50: #fdf8f1;
+  --color-kuah-100: #f8ecd9;
+  --color-kuah-200: #f0d6b0;
+  --color-kuah-500: #d9822b;
+  --color-kuah-600: #bf6a17;
+  --color-kuah-700: #9a5212;
+  --color-arang: #2b211b;
+}
+
+body {
+  background: var(--color-kuah-50);
+  color: var(--color-arang);
+}
+
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+}
