@@ -23,6 +23,8 @@ export interface MenuItem {
   harga: number;
   hargaOnline: number;
   resep: BarisResep[];
+  /** Foto di folder public/. Sementara ilustrasi AI; ganti file dengan nama sama untuk foto asli. */
+  foto?: string;
 }
 
 export const BAHAN: Bahan[] = [
@@ -46,9 +48,9 @@ const RESEP_BIASA: BarisResep[] = [
 ];
 
 export const MENU: MenuItem[] = [
-  { id: "mie-biasa", nama: "Mie Ayam Biasa", kategori: "Mie Ayam", harga: 15000, hargaOnline: 18000, resep: RESEP_BIASA },
+  { id: "mie-biasa", foto: "/menu/mie-biasa.webp", nama: "Mie Ayam Biasa", kategori: "Mie Ayam", harga: 15000, hargaOnline: 18000, resep: RESEP_BIASA },
   {
-    id: "mie-jumbo", nama: "Mie Ayam Jumbo", kategori: "Mie Ayam", harga: 20000, hargaOnline: 24000,
+    id: "mie-jumbo", foto: "/menu/mie-jumbo.webp", nama: "Mie Ayam Jumbo", kategori: "Mie Ayam", harga: 20000, hargaOnline: 24000,
     resep: [
       { bahan: "mie", takaran: 180 },
       { bahan: "ayam", takaran: 90 },
@@ -56,15 +58,15 @@ export const MENU: MenuItem[] = [
       { bahan: "bumbu", takaran: 1 },
     ],
   },
-  { id: "mie-bakso", nama: "Mie Ayam Bakso", kategori: "Mie Ayam", harga: 20000, hargaOnline: 24000, resep: [...RESEP_BIASA, { bahan: "bakso", takaran: 3 }] },
-  { id: "mie-pangsit", nama: "Mie Ayam Pangsit", kategori: "Mie Ayam", harga: 19000, hargaOnline: 23000, resep: [...RESEP_BIASA, { bahan: "pangsit", takaran: 3 }] },
-  { id: "mie-ceker", nama: "Mie Ayam Ceker", kategori: "Mie Ayam", harga: 19000, hargaOnline: 23000, resep: [...RESEP_BIASA, { bahan: "ceker", takaran: 2 }] },
-  { id: "bakso-3", nama: "Bakso (3)", kategori: "Tambahan", harga: 6000, hargaOnline: 8000, resep: [{ bahan: "bakso", takaran: 3 }] },
-  { id: "pangsit-3", nama: "Pangsit (3)", kategori: "Tambahan", harga: 5000, hargaOnline: 7000, resep: [{ bahan: "pangsit", takaran: 3 }] },
-  { id: "ceker-2", nama: "Ceker (2)", kategori: "Tambahan", harga: 5000, hargaOnline: 7000, resep: [{ bahan: "ceker", takaran: 2 }] },
-  { id: "es-teh", nama: "Es Teh", kategori: "Minuman", harga: 4000, hargaOnline: 6000, resep: [{ bahan: "teh", takaran: 1 }] },
-  { id: "es-jeruk", nama: "Es Jeruk", kategori: "Minuman", harga: 7000, hargaOnline: 9000, resep: [{ bahan: "jeruk", takaran: 1 }] },
-  { id: "air-mineral", nama: "Air Mineral", kategori: "Minuman", harga: 4000, hargaOnline: 6000, resep: [{ bahan: "air", takaran: 1 }] },
+  { id: "mie-bakso", foto: "/menu/mie-bakso.webp", nama: "Mie Ayam Bakso", kategori: "Mie Ayam", harga: 20000, hargaOnline: 24000, resep: [...RESEP_BIASA, { bahan: "bakso", takaran: 3 }] },
+  { id: "mie-pangsit", foto: "/menu/mie-pangsit.webp", nama: "Mie Ayam Pangsit", kategori: "Mie Ayam", harga: 19000, hargaOnline: 23000, resep: [...RESEP_BIASA, { bahan: "pangsit", takaran: 3 }] },
+  { id: "mie-ceker", foto: "/menu/mie-ceker.webp", nama: "Mie Ayam Ceker", kategori: "Mie Ayam", harga: 19000, hargaOnline: 23000, resep: [...RESEP_BIASA, { bahan: "ceker", takaran: 2 }] },
+  { id: "bakso-3", foto: "/menu/bakso-3.webp", nama: "Bakso (3)", kategori: "Tambahan", harga: 6000, hargaOnline: 8000, resep: [{ bahan: "bakso", takaran: 3 }] },
+  { id: "pangsit-3", foto: "/menu/pangsit-3.webp", nama: "Pangsit (3)", kategori: "Tambahan", harga: 5000, hargaOnline: 7000, resep: [{ bahan: "pangsit", takaran: 3 }] },
+  { id: "ceker-2", foto: "/menu/ceker-2.webp", nama: "Ceker (2)", kategori: "Tambahan", harga: 5000, hargaOnline: 7000, resep: [{ bahan: "ceker", takaran: 2 }] },
+  { id: "es-teh", foto: "/menu/es-teh.webp", nama: "Es Teh", kategori: "Minuman", harga: 4000, hargaOnline: 6000, resep: [{ bahan: "teh", takaran: 1 }] },
+  { id: "es-jeruk", foto: "/menu/es-jeruk.webp", nama: "Es Jeruk", kategori: "Minuman", harga: 7000, hargaOnline: 9000, resep: [{ bahan: "jeruk", takaran: 1 }] },
+  { id: "air-mineral", foto: "/menu/air-mineral.webp", nama: "Air Mineral", kategori: "Minuman", harga: 4000, hargaOnline: 6000, resep: [{ bahan: "air", takaran: 1 }] },
 ];
 
 export interface Pengaturan {

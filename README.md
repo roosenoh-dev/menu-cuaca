@@ -6,6 +6,7 @@ Cakupan dan rumus ada di [HANDOFF.md](HANDOFF.md) (bagian "Cakupan tugas" yang b
 - Tanpa login dan tanpa database server. Pesanan disimpan di **localStorage** browser.
 - Semua menu, resep, harga bahan, komisi 20%, biaya tetap Rp9 juta/bulan, dan modal Rp60 juta adalah **data contoh** (`src/lib/data.ts`).
 - Zona waktu Asia/Jakarta, Rupiah tanpa desimal.
+- Foto menu di `public/menu/` adalah **ilustrasi buatan AI** (sementara). Untuk foto asli, ganti file dengan nama yang sama (`<id-menu>.webp`, rasio 4:3, sekitar 640×480). File `.jpg` atau `.png` juga bisa, asalkan kolom `foto` di `src/lib/data.ts` ikut diganti. Menu tanpa foto menampilkan ikon kategori.
 
 ## Layar
 
@@ -45,6 +46,7 @@ src/lib/tanggal.ts     tanggal Asia/Jakarta
 src/lib/store.ts       penyimpanan localStorage (UUID per pesanan, simpan ulang tidak menggandakan)
 src/lib/contoh.ts      pembuat data pesanan contoh 14 hari
 src/components/        Pos, Laporan, Nav
+public/menu/           foto menu (sementara ilustrasi AI)
 docs/reference/        tempat prototipe-kasir.html
 docs/arsip/            halaman lama "menu cuaca" yang sebelumnya ada di repo ini
 ```

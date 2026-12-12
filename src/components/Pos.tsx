@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useMemo, useState } from "react";
 import { buatPesanan, cariMenu, hargaMenu, type IsiKeranjang, type Kanal } from "@/lib/calc";
 import { KATEGORI, MENU, METODE_BAYAR, PLATFORM, type Kategori, type MetodeBayar, type Platform } from "@/lib/data";
@@ -136,14 +137,31 @@ export default function Pos() {
               <button
                 key={m.id}
                 onClick={() => tambah(m.id)}
-                className={`relative flex min-h-28 flex-col justify-between rounded-2xl border bg-white p-4 text-left shadow-sm transition active:scale-[.98] ${
+                className={`relative flex flex-col overflow-hidden rounded-2xl border bg-white text-left shadow-sm transition active:scale-[.98] ${
                   qty > 0 ? "border-kuah-500 ring-2 ring-kuah-200" : "border-kuah-100 hover:border-kuah-500"
                 }`}
               >
-                <span className="font-semibold leading-tight">{m.nama}</span>
-                <span className="mt-3 text-lg font-bold text-kuah-700">{rupiah(hargaMenu(m, kanal))}</span>
+                <span className="relative block aspect-[4/3] w-full bg-kuah-100">
+                  {m.foto ? (
+                    <Image
+                      src={m.foto}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    <span aria-hidden className="grid h-full place-items-center text-4xl">
+                      {IKON[m.kategori]}
+                    </span>
+                  )}
+                </span>
+                <span className="flex flex-1 flex-col justify-between gap-1 p-3">
+                  <span className="font-semibold leading-tight">{m.nama}</span>
+                  <span className="text-lg font-bold text-kuah-700">{rupiah(hargaMenu(m, kanal))}</span>
+                </span>
                 {qty > 0 && (
-                  <span className="absolute right-3 top-3 grid h-7 min-w-7 place-items-center rounded-full bg-kuah-600 px-2 text-sm font-bold text-white">
+                  <span className="absolute right-2 top-2 grid h-8 min-w-8 place-items-center rounded-full bg-kuah-600 px-2 text-sm font-bold text-white shadow ring-2 ring-white">
                     {qty}
                   </span>
                 )}
