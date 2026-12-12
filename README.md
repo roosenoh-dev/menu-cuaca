@@ -1,6 +1,6 @@
-# Kasir Mie Ayam
+# POS Mie Ayam
 
-Tugas Minibootcamp: web app kasir dan laporan balik modal untuk kedai mie ayam.
+Tugas Minibootcamp: web app POS (kasir) dan laporan balik modal untuk kedai mie ayam.
 Cakupan dan rumus ada di [HANDOFF.md](HANDOFF.md) (bagian "Cakupan tugas" yang berlaku).
 
 - Tanpa login dan tanpa database server. Pesanan disimpan di **localStorage** browser.
@@ -11,7 +11,7 @@ Cakupan dan rumus ada di [HANDOFF.md](HANDOFF.md) (bagian "Cakupan tugas" yang b
 
 | Rute | Isi |
 |---|---|
-| `/` Kasir | Menu per kategori, keranjang, Offline/Online, aplikasi (GoFood/GrabFood/ShopeeFood) atau pembayaran (Tunai/QRIS/Transfer, dengan kembalian), simpan pesanan, daftar pesanan hari ini dengan tombol batal |
+| `/` POS | Menu per kategori, keranjang, Offline/Online, aplikasi (GoFood/GrabFood/ShopeeFood) atau pembayaran (Tunai/QRIS/Transfer, dengan kembalian), simpan pesanan, daftar pesanan hari ini dengan tombol batal |
 | `/laporan` | Sales, Profit, Jumlah Customer, BEP (rupiah dan porsi mie per hari), Balik modal, rincian profit, tabel per hari. Periode: hari ini, 7 hari, bulan ini, sejak mulai. Tombol "Isi data contoh" mengisi 14 hari pesanan untuk demo |
 
 ## Menjalankan
@@ -44,7 +44,7 @@ src/lib/calc.ts        rumus HPP, pesanan, BEP, biaya tetap, ringkasan periode
 src/lib/tanggal.ts     tanggal Asia/Jakarta
 src/lib/store.ts       penyimpanan localStorage (UUID per pesanan, simpan ulang tidak menggandakan)
 src/lib/contoh.ts      pembuat data pesanan contoh 14 hari
-src/components/        Kasir, Laporan, Nav
+src/components/        Pos, Laporan, Nav
 docs/reference/        tempat prototipe-kasir.html
 docs/arsip/            halaman lama "menu cuaca" yang sebelumnya ada di repo ini
 ```

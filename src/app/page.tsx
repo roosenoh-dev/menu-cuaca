@@ -1,5 +1,5 @@
-import Kasir from "@/components/Kasir";
+import Pos from "@/components/Pos";
 
-export default function HalamanKasir() {
-  return <Kasir />;
+export default function HalamanPos() {
+  return <Pos />;
 }

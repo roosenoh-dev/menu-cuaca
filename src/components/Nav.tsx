@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const TAUTAN = [
-  { href: "/", label: "Kasir" },
+  { href: "/", label: "POS" },
   { href: "/laporan", label: "Laporan" },
 ];
 
@@ -15,7 +15,7 @@ export default function Nav() {
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
         <span className="flex items-center gap-2 font-bold">
           <span aria-hidden className="text-2xl">🍜</span>
-          Kasir Mie Ayam
+          POS Mie Ayam
         </span>
         <nav className="ml-auto flex gap-1 rounded-full bg-kuah-100 p-1">
           {TAUTAN.map((t) => {

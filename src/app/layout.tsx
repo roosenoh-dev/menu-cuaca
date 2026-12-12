@@ -3,8 +3,8 @@ import Nav from "@/components/Nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kasir Mie Ayam",
-  description: "Kasir dan laporan balik modal untuk kedai mie ayam (tugas Minibootcamp, data contoh).",
+  title: "POS Mie Ayam",
+  description: "POS dan laporan balik modal untuk kedai mie ayam (tugas Minibootcamp, data contoh).",
 };
 
 export const viewport: Viewport = {

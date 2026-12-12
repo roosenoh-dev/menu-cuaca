@@ -46,7 +46,7 @@ function Pilihan<T extends string>({
   );
 }
 
-export default function Kasir() {
+export default function Pos() {
   const keadaan = useKeadaan();
   const [kategori, setKategori] = useState<Kategori>("Mie Ayam");
   const [keranjang, setKeranjang] = useState<IsiKeranjang[]>([]);
